@@ -1,0 +1,36 @@
+{
+  "name": "webapi08122026",
+  "version": "1.0.0",
+  "description": "Node.js course homework - Shelly Sher (lecturer: Yaron Lapidot)",
+  "main": "webapi0412026/server.js",
+  "scripts": {
+    "start": "node webapi0412026/server.js",
+    "dev": "nodemon webapi0412026/server.js",
+    "start:http": "node 02-http-server/server.js",
+    "start:express": "nodemon ecommerce-web-api/server.js",
+    "start:webapi30112026": "nodemon webapi30112026/server.js",
+    "start:webapi0412026": "nodemon webapi0412026/server.js",
+    "js:ticket": "node 01-js-basics/ticket-price.js",
+    "js:ex1": "node 01-js-basics/arrow-callback/ex1.js",
+    "js:ex2": "node 01-js-basics/arrow-callback/ex2.js",
+    "js:ex3": "node 01-js-basics/arrow-callback/ex3.js",
+    "js:ex4": "node 01-js-basics/arrow-callback/ex4.js",
+    "js:ex5": "node 01-js-basics/arrow-callback/ex5.js",
+    "seed": "node webapi0412026/seed/seed.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["nodejs", "express", "mongodb", "mongoose", "webapi"],
+  "author": "Shelly Sher",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "mongoose": "^9.13.2",
+    "morgan": "^1.12.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
